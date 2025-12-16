@@ -136,12 +136,16 @@ The system operates in the following environment:
 **3.3 Functional Requirements**
 
 **Context Diagram**
+<img width="589" height="481" alt="image" src="https://github.com/user-attachments/assets/a014feec-b841-4631-af1e-ec85a59b6a82" />
 
 **Admin Use case**
+<img width="1154" height="1428" alt="image" src="https://github.com/user-attachments/assets/1b932298-d9fa-4856-bab3-a5615bfdbd5b" />
 
 **Manager useCase**
+<img width="602" height="636" alt="image" src="https://github.com/user-attachments/assets/0a8352fe-6201-40d3-bbf4-41d6b98f7d6a" />
 
 **Employee and Fire Unit Use Case**
+<img width="391" height="633" alt="image" src="https://github.com/user-attachments/assets/b83e9120-89d2-4895-a189-7e10924898ab" />
 
 **3.3.1 User & Access Management**
 
