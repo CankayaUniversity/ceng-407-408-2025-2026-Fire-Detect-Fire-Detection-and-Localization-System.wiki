@@ -155,7 +155,7 @@ The system operates in the following environment:
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/b83e9120-89d2-4895-a189-7e10924898ab" />
 
-**3.3.1 User & Access Management**
+### **3.3.1 User & Access Management**
 
 **FR-01 (Admin Only)** - The Admin shall create user accounts and enable users to log in to the system securely. **FR-02** - The Admin shall assign a role to each user from the following roles:
 
@@ -171,18 +171,18 @@ The system operates in the following environment:
 **FR-04 (Admin Only)** - The Admin shall control user access by assigning permissions based on user roles.  
 **FR-05 (Admin Only)** - The Admin shall ensure that users can access only the data belonging to their own organization.
 
-**3.3.2 Camera & Zone Management**
+### **3.3.2 Camera & Zone Management**
 
 **FR-06 (Admin Only)** - Admin shall add, edit, and remove IP cameras.  
 **FR-07 (Admin Only)** - Admin shall define operational zones (e.g., A Block, B Block).  
 **FR-08 (Admin Only)** - Cameras shall be assigned to zones by the Admin.
 
-**3.3.3 Fire & Smoke Detection**
+### **3.3.3 Fire & Smoke Detection**
 
 **FR-10** - The system shall automatically analyze incoming camera images for fire and smoke detection.  
 **FR-11** - The system shall classify detections as: Smoke Flame Smoke & Flame
 
-**3.3.4 Alerting & Notification**
+### **3.3.4 Alerting & Notification**
 
 **FR-12** - When the system detects a possible fire event in a zone (e.g., A Block), it shall generate a **Fire Suspicion Alert** and send it to:
 
@@ -206,7 +206,7 @@ The system operates in the following environment:
   - The **Other / Fire Response Unit**.
 - No company-wide alert shall be sent.
 
-**3.3.5 Live Camera Access**
+### **3.3.5 Live Camera Access**
 
 **FR-16** - When there is no active fire alert:
 
@@ -234,7 +234,7 @@ The system operates in the following environment:
 
 **FR-18** - Employees and Other users shall **never** access live camera streams under any condition.
 
-## **3.3.6 Mobile Application Functions**
+### **3.3.6 Mobile Application Functions**
 
 **FR-19** -Only the **Manager** shall be allowed to confirm or reject fire alerts.
 
@@ -242,7 +242,7 @@ The system operates in the following environment:
 
 **FR-21 (BYOD)** - Users shall log in from their **own personal mobile devices**.
 
-## **3.3.7 Logging & Reporting**
+### **3.3.7 Logging & Reporting**
 
 **FR-22** - The system shall log all major system events.  
 **FR-23** - Admin and Manager shall access system reports.
