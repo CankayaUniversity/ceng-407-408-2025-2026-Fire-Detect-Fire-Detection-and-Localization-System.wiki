@@ -283,15 +283,15 @@ Alert messages displayed in the mobile application shall be clear, concise, and 
 
 **NFR-13 - Alert Delivery Latency** Fire suspicion alerts shall be delivered to the relevant users' mobile applications within **≤ 3 seconds** after the detection decision is made.
 
-### **NFR-14 - Manager Decision Response Time**
+**NFR-14 - Manager Decision Response Time**
 
 After a Fire Suspicion Alert is generated, the system shall allow the Manager to access the live camera stream and submit an approve/reject decision with a system response time of **≤ 1 second** per action.
 
-### **NFR-15 - System Throughput**
+**NFR-15 - System Throughput**
 
 The system shall support simultaneous processing of video streams from at least **N cameras** without degradation in detection latency beyond defined limits.
 
-### **NFR-16 - Detection Accuracy**
+**NFR-16 - Detection Accuracy**
 
 The fire detection algorithm shall achieve at least:
 
