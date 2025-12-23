@@ -133,7 +133,7 @@ The system operates in the following environment:
 
 - Cloud infrastructure resources scale according to system load.
 
-**3.3 Functional Requirements**
+# **3.3 Functional Requirements**
 
 **Context Diagram**
 
