@@ -1,14 +1,14 @@
-# **3\. Software Requirements Specification**
+# **1\. Software Requirements Specification**
 
-## **3.1 Introduction**
+## **1.1 Introduction**
 
-### **3.1.1 Purpose**
+### **1.1.1 Purpose**
 
 The purpose of this Software Requirements Specification (SRS) document is to define the functional and non-functional requirements of a cloud-based fire and smoke detection and alerting system that operates on existing IP camera infrastructures. This document serves as a reference for system developers, project stakeholders, instructors, and evaluators by clearly describing system behavior, constraints, performance expectations, and user interactions.
 
 The SRS provides a structured description of system functionalities, access control rules, alert workflows, performance criteria, and security requirements to ensure a reliable and safe fire detection solution.
 
-### **3.1.2 Scope**
+### **1.1.2 Scope**
 
 The system described in this document is an AI-assisted fire and smoke detection platform designed to analyze live video streams from IP cameras deployed in buildings, industrial facilities, and designated zones. The system automatically detects potential fire incidents, generates alerts, and supports human-in-the-loop verification through managerial approval.
 
@@ -30,7 +30,7 @@ Key features within the scope of the system include:
 
 The system does not perform physical fire suppression, firefighting actions, or emergency dispatch operations. It functions solely as a detection, alerting, and decision-support system.
 
-### **3.1.3 Definitions, Acronyms, and Abbreviations**
+### **1.1.3 Definitions, Acronyms, and Abbreviations**
 
 | **Term** | **Description** |
 | --- | --- |
@@ -44,7 +44,7 @@ The system does not perform physical fire suppression, firefighting actions, or 
 | BYOD | Bring Your Own Device |
 | Cloud Server | Centralized remote computing infrastructure |
 
-### **3.1.4 References**
+### **1.1.4 References**
 
 - IEEE Std 29148-2018 - Systems and Software Engineering - Life Cycle Processes - Requirements Engineering  
 
@@ -54,9 +54,9 @@ The system does not perform physical fire suppression, firefighting actions, or 
 
 - ONVIF and RTSP protocol specifications
 
-## **3.2 Overall Description**
+## **1.2 Overall Description**
 
-### **3.2.1 Product Perspective**
+### **1.2.1 Product Perspective**
 
 The proposed system is a new, standalone software solution designed to integrate with existing CCTV and IP camera infrastructures. It operates as a cloud-based service that receives video streams from cameras, performs real-time analysis, and distributes alerts to users through a mobile application.
 
@@ -72,7 +72,7 @@ The system architecture includes:
 
 A system context diagram will be provided to illustrate the interaction between users, cameras, cloud services, and external systems.
 
-### **3.2.2 Product Functions**
+### **1.2.2 Product Functions**
 
 At a high level, the system provides the following functions:
 
@@ -87,7 +87,7 @@ At a high level, the system provides the following functions:
 - Controlled live camera access during incident verification
 - Logging of system events and generation of reports  
 
-### **3.2.3 User Classes and Characteristics**
+### **1.2.3 User Classes and Characteristics**
 
 The system defines four user roles:
 
@@ -101,7 +101,7 @@ The system defines four user roles:
 
 Each role has strictly defined permissions to ensure security, privacy, and operational correctness.
 
-### **3.2.4 Operating Environment**
+### **1.2.4 Operating Environment**
 
 The system operates in the following environment:
 
@@ -113,7 +113,7 @@ The system operates in the following environment:
 
 - Internet connectivity for real-time communication  
 
-### **3.2.5 Design and Implementation Constraints**
+### **1.2.5 Design and Implementation Constraints**
 
 - The system must be compatible with commonly used IP camera standards.  
 
@@ -123,7 +123,7 @@ The system operates in the following environment:
 
 - Organizational data must remain isolated across tenants.  
 
-### **3.2.6 Assumptions and Dependencies**
+### **1.2.6 Assumptions and Dependencies**
 
 - IP cameras are operational and properly configured.  
 
@@ -133,7 +133,7 @@ The system operates in the following environment:
 
 - Cloud infrastructure resources scale according to system load.
 
-## **3.3 Functional Requirements**
+## **1.3 Functional Requirements**
 
 **Context Diagram**
 
@@ -155,7 +155,7 @@ The system operates in the following environment:
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/b83e9120-89d2-4895-a189-7e10924898ab" />
 
-### **3.3.1 User & Access Management**
+### **1.3.1 User & Access Management**
 
 **FR-01 (Admin Only)** - The Admin shall create user accounts and enable users to log in to the system securely. **FR-02** - The Admin shall assign a role to each user from the following roles:
 
@@ -171,18 +171,18 @@ The system operates in the following environment:
 **FR-04 (Admin Only)** - The Admin shall control user access by assigning permissions based on user roles.  
 **FR-05 (Admin Only)** - The Admin shall ensure that users can access only the data belonging to their own organization.
 
-### **3.3.2 Camera & Zone Management**
+### **1.3.2 Camera & Zone Management**
 
 **FR-06 (Admin Only)** - Admin shall add, edit, and remove IP cameras.  
 **FR-07 (Admin Only)** - Admin shall define operational zones (e.g., A Block, B Block).  
 **FR-08 (Admin Only)** - Cameras shall be assigned to zones by the Admin.
 
-### **3.3.3 Fire & Smoke Detection**
+### **1.3.3 Fire & Smoke Detection**
 
 **FR-10** - The system shall automatically analyze incoming camera images for fire and smoke detection.  
 **FR-11** - The system shall classify detections as: Smoke Flame Smoke & Flame
 
-### **3.3.4 Alerting & Notification**
+### **1.3.4 Alerting & Notification**
 
 **FR-12** - When the system detects a possible fire event in a zone (e.g., A Block), it shall generate a **Fire Suspicion Alert** and send it to:
 
@@ -206,7 +206,7 @@ The system operates in the following environment:
   - The **Other / Fire Response Unit**.
 - No company-wide alert shall be sent.
 
-### **3.3.5 Live Camera Access**
+### **1.3.5 Live Camera Access**
 
 **FR-16** - When there is no active fire alert:
 
@@ -234,7 +234,7 @@ The system operates in the following environment:
 
 **FR-18** - Employees and Other users shall **never** access live camera streams under any condition.
 
-### **3.3.6 Mobile Application Functions**
+### **1.3.6 Mobile Application Functions**
 
 **FR-19** -Only the **Manager** shall be allowed to confirm or reject fire alerts.
 
@@ -242,7 +242,7 @@ The system operates in the following environment:
 
 **FR-21 (BYOD)** - Users shall log in from their **own personal mobile devices**.
 
-### **3.3.7 Logging & Reporting**
+### **1.3.7 Logging & Reporting**
 
 **FR-22** - The system shall log all major system events.  
 **FR-23** - Admin and Manager shall access system reports.
