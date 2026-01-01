@@ -247,7 +247,7 @@ The system operates in the following environment:
 **FR-22** - The system shall log all major system events.  
 **FR-23** - Admin and Manager shall access system reports.
 
-## **3.4 Non-Functional Requirements**
+## **1.4 Non-Functional Requirements**
 
 NFR-01 - Secure Communication  
 All data transmitted between IP cameras, cloud servers, and mobile applications shall be encrypted to prevent unauthorized access and data interception.
