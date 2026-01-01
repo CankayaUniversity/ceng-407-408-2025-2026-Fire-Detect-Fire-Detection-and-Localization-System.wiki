@@ -1,3 +1,5 @@
+2. Literature Review
+
 # Abstract
 Early fire detection plays a critical role in protecting human life and reducing environmental and economic losses, especially in environments where traditional sensor-based systems struggle due to limited coverage or delayed reactions. Traditional fire alarms typically rely on smoke, heat, or gas thresholds, which often leads to late detection or false alerts. Recent advances in computer vision, deep learning, and cloud technologies provide new opportunities for building more reliable and scalable fire detection systems.
 This study presents a cloud supported fire and smoke detection approach that uses camera images and a deep learning model capable of identifying flame and smoke as separate classes. Unlike traditional systems, the proposed design processes visual data through a remote backend and provides real time mobile notifications to users, enabling faster response and remote monitoring. The literature review examines three main areas: conventional sensor limitations, image based fire detection methods using CNN and Transformer architectures, and cloud edge infrastructures required for real-time deployment.
