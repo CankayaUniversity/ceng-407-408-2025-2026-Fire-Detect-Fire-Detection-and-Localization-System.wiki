@@ -1,4 +1,4 @@
-# **1 Introduction**
+# **1. Introduction**
 
 ## **1.1 Purpose**
 
@@ -52,7 +52,7 @@ The system does not perform physical fire suppression, firefighting actions, or 
 
 - ONVIF and RTSP protocol specifications
 
-# **2 Overall Description**
+# **2. Overall Description**
 
 ## **2.1 Product Perspective**
 
@@ -131,7 +131,7 @@ The system operates in the following environment:
 
 - Cloud infrastructure resources scale according to system load.
 
-# **3 Functional Requirements**
+# **3. Functional Requirements**
 
 **Context Diagram**
 
@@ -245,7 +245,7 @@ The system operates in the following environment:
 **FR-22** - The system shall log all major system events.  
 **FR-23** - Admin and Manager shall access system reports.
 
-# **4 Non-Functional Requirements**
+# **4. Non-Functional Requirements**
 
 NFR-01 - Secure Communication  
 All data transmitted between IP cameras, cloud servers, and mobile applications shall be encrypted to prevent unauthorized access and data interception.
