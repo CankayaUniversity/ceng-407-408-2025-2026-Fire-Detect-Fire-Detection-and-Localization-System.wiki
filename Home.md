@@ -13,5 +13,5 @@ Fire Detect: Fire Detection and Localization System
 * Erkin Ata YAZICI - 202311412
 * Kutalmış Alp Fidan - 202211401
 
-## Supervisor:
+## Supervisor
 * Prof. Dr. Murat KOYUNCU
