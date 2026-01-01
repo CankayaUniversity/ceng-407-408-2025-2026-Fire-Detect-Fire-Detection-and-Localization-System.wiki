@@ -35,7 +35,7 @@ In addition, many studies mainly focus on giving a simple fire/no fire result an
 Real time performance is another challenge. Since deep learning models require high computational power, processing delays can occur, especially on low end hardware. Recently, edge computing has been used in some studies to reduce this delay, but the number of such works is still limited and more research is needed [10].
 In this project, we aim to address these issues by building a system that can detect both flame and smoke separately using deep learning. Treating flame and smoke as two different classes helps reduce false alarms caused by fog, steam, or other similar visual effects. We also use an edge based or cloud-supported approach to make the model faster and more suitable for real time use. With these improvements, the study contributes to closing some of the gaps found in the literature while also creating a system that can be applied in real environments.
 
-## References
+# References
 [1] A. Rehman et al., “Smart Fire Detection and Deterrent System for Human Savior by Using Internet of Things (IoT),” Energies, vol. 14, no. 17, p. 5500, 2021. [Online]. Available: [https://www.mdpi.com/1996-1073/14/17/5500](https://www.mdpi.com/1996-1073/14/17/5500) MDPI
 
 [2] U. I. Abdullahi, W. Zhang, Y. Cao, and G. Irankunda, “Integrating IoT Technology for Fire Risk Monitoring and Assessment in Residential Building Design,” Buildings, vol. 15, no. 8, p. 1346, 2025. [Online]. Available: [https://www.mdpi.com/2075-5309/15/8/1346](https://www.mdpi.com/2075-5309/15/8/1346) MDPI
