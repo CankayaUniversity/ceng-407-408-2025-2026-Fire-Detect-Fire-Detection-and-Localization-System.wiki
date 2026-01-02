@@ -137,7 +137,7 @@ The system operates in the following environment:
 <img width="1014" height="695" alt="contextdgggbabuu" src="https://github.com/user-attachments/assets/4ecc8315-2224-468a-9ada-adc1bc5d87c9" />
 
 
-**Admin Use case**
+**Admin Use Case**
 
 
 <img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/1b932298-d9fa-4856-bab3-a5615bfdbd5b" />
