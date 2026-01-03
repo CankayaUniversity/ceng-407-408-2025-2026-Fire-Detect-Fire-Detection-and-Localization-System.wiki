@@ -16,6 +16,4 @@ Fire Detect: Fire Detection and Localization System
 ## Supervisor
 * Prof. Dr. Murat KOYUNCU
 
-## Documents
-* [[CENG 407 Project Report]]
 
