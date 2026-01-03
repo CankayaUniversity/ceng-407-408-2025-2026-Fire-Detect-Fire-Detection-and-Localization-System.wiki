@@ -139,8 +139,8 @@ The system operates in the following environment:
 
 **Admin Use Case**
 
+![Picture1](https://github.com/user-attachments/assets/d4b1ad3c-cb4a-4840-a87a-cb3ec1ee9abc)
 
-<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/1b932298-d9fa-4856-bab3-a5615bfdbd5b" />
 
 **Manager Use Case**
 
