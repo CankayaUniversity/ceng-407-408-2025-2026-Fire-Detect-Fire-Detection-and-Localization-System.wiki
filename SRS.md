@@ -54,7 +54,7 @@ The system does not perform physical fire suppression, firefighting actions, or 
 
 # **3.2. Overall Description**
 
-## **2.1 Product Perspective**
+## **3.2.1 Product Perspective**
 
 The proposed system is a new, standalone software solution designed to integrate with existing CCTV and IP camera infrastructures. It operates as a cloud-based service that receives video streams from cameras, performs real-time analysis, and distributes alerts to users through a mobile application.
 
