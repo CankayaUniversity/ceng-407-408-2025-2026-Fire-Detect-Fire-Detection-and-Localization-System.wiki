@@ -137,24 +137,36 @@ The system operates in the following environment:
 <img width="1014" height="695" alt="contextdgggbabuu" src="https://github.com/user-attachments/assets/4ecc8315-2224-468a-9ada-adc1bc5d87c9" />
 
 
+
+
 **Admin Use Case**
 
 ![Picture1](https://github.com/user-attachments/assets/d4b1ad3c-cb4a-4840-a87a-cb3ec1ee9abc)
 
 
+
 **Manager Use Case**
 
+![Picture2](https://github.com/user-attachments/assets/c6dace9d-8b45-43a9-be5f-a9c5d7afe1bf)
 
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/0a8352fe-6201-40d3-bbf4-41d6b98f7d6a" />
+
 
 **Employee and Fire Unit Use Case**
 
+![Picture3](https://github.com/user-attachments/assets/63b836ee-e209-4631-94ec-d069f98596ca)
 
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/b83e9120-89d2-4895-a189-7e10924898ab" />
+
+
+**Fire & Smoke Detection System (IP Camera Interaction)**
+
+![Picture4](https://github.com/user-attachments/assets/e857936f-f877-4502-a15d-9d68b79e073c)
+
 
 ## **3.3.1 User & Access Management**
 
-**FR-01 (Admin Only)** - The Admin shall create user accounts and enable users to log in to the system securely. **FR-02** - The Admin shall assign a role to each user from the following roles:
+**FR-01 (Admin Only)** - The Admin shall create user accounts and enable users to log in to the system securely. 
+
+**FR-02** - The Admin shall assign a role to each user from the following roles:
 
 - Admin  
 
@@ -164,39 +176,38 @@ The system operates in the following environment:
 
 - Other
 
-**FR-03 (Admin Only)** - The Admin shall reset user passwords when required..  
+**FR-03 (Admin Only)** - The Admin shall reset user passwords when required.
 **FR-04 (Admin Only)** - The Admin shall control user access by assigning permissions based on user roles.  
-**FR-05 (Admin Only)** - The Admin shall ensure that users can access only the data belonging to their own organization.
 
 ## **3.3.2 Camera & Zone Management**
 
-**FR-06 (Admin Only)** - Admin shall add, edit, and remove IP cameras.  
-**FR-07 (Admin Only)** - Admin shall define operational zones (e.g., A Block, B Block).  
-**FR-08 (Admin Only)** - Cameras shall be assigned to zones by the Admin.
+**FR-05 (Admin Only)** - Admin shall add, edit, and remove IP cameras.  
+**FR-06 (Admin Only)** - Admin shall define operational zones (e.g., A Block, B Block).  
+**FR-07 (Admin Only)** - Cameras shall be assigned to zones by the Admin.
 
 ## **3.3.3 Fire & Smoke Detection**
 
-**FR-10** - The system shall automatically analyze incoming camera images for fire and smoke detection.  
-**FR-11** - The system shall classify detections as: Smoke Flame Smoke & Flame
+**FR-08** - The system shall automatically analyze incoming camera images for fire and smoke detection.  
+**FR-09** - The system shall classify detections as: Smoke, Flame, Smoke & Flame
 
 ## **3.3.4 Alerting & Notification**
 
-**FR-12** - When the system detects a possible fire event in a zone (e.g., A Block), it shall generate a **Fire Suspicion Alert** and send it to:
+**FR-10** - When the system detects a possible fire event in a zone (e.g., A Block), it shall generate a **Fire Suspicion Alert** and send it to:
 
 - The **Manager** (with approval authority),
 - The **Employees of the related zone** (e.g., A Block workers),
 - The **Other users / Fire Response Unit**.
 
-**FR-13** - The system shall allow the **Manager** to:
+**FR-11** - The system shall allow the **Manager** to:
 
 - Approve the fire alert as **Confirmed Fire**, or
 - Reject the alert as **False Alarm**.
 
-**FR-14** - If the Manager confirms the fire:
+**FR-12** - If the Manager confirms the fire:
 
 - The system shall send a **fire alert notification to all employees across the entire company**.
 
-**FR-15** - If the Manager marks the alert as **False Alarm**:
+**FR-13** - If the Manager marks the alert as **False Alarm**:
 
 - The system shall send a **false alarm notification only to**:
   - The related zone (e.g., A Block employees),
@@ -205,14 +216,14 @@ The system operates in the following environment:
 
 ## **3.3.5 Live Camera Access**
 
-**FR-16** - When there is no active fire alert:
+**FR-14** - When there is no active fire alert:
 
 - **Only the Admin** shall be always allowed to access **live cameras** for:
   - Camera testing,
   - System check purposes.
 - Manager, Employee, and Other users shall NOT have live camera access during no active alarm.
 
-**FR-17** - When a **Fire Suspicion Alert** is generated:
+**FR-15** - When a **Fire Suspicion Alert** is generated:
 
 - **Only the Manager** shall be able to:
   - Access the **live camera** of the related zone,
@@ -229,63 +240,64 @@ The system operates in the following environment:
   - Only the **related zone employees and Other users** receive false alarm info.
   - **Live camera access remains restricted.**
 
-**FR-18** - Employees and Other users shall **never** access live camera streams under any condition.
+**FR-16** - Employees and Other users shall **never** access live camera streams under any condition.
 
 ## **3.3.6 Mobile Application Functions**
 
-**FR-19** -Only the **Manager** shall be allowed to confirm or reject fire alerts.
+**FR-17** -Only the **Manager** shall be allowed to confirm or reject fire alerts.
 
-**FR-20** - Users shall view alert lists relevant to their assigned zone and role.
-
-**FR-21 (BYOD)** - Users shall log in from their **own personal mobile devices**.
+**FR-18** - Users shall view alert lists relevant to their assigned zone and role.
 
 ## **3.3.7 Logging & Reporting**
 
-**FR-22** - The system shall log all major system events.  
-**FR-23** - Admin and Manager shall access system reports.
+**FR-19** - The system shall log all major system events.  
+**FR-20** - Admin and Manager shall access system reports.
 
 # **3.4. Non-Functional Requirements**
 
-NFR-01 - Secure Communication  
+**NFR-01 - Secure Communication**  
 All data transmitted between IP cameras, cloud servers, and mobile applications shall be encrypted to prevent unauthorized access and data interception.
 
-NFR-02 - Organizational Data Isolation  
+**NFR-02 - Organizational Data Isolation**  
 The system shall ensure strict data isolation between different organizations so that users can only access camera streams, alerts, and reports belonging to their own organization.
 
-NFR-03 - Automatic Session Expiration  
+**NFR-03 - Automatic Session Expiration**  
 User sessions shall automatically expire after a period of inactivity in order to reduce the risk of unauthorized access, especially on personal mobile devices.
 
-NFR-04 - Continuous System Availability  
+**NFR-04 - Continuous System Availability**
 The system shall operate continuously (24/7) to provide uninterrupted fire monitoring and alerting services, except during scheduled maintenance periods.
 
-NFR-05 - Low Latency Alert Delivery  
+**NFR-05 - Low Latency Alert Delivery** 
 Fire suspicion and confirmed fire alerts shall be delivered to users with minimal delay to support rapid decision making and emergency response.
 
-NFR-06 - Usability for Non-Technical Users  
+**NFR-06 - Usability for Non-Technical Users**  
 The mobile application shall be easy to understand and use by non technical users such as factory workers and emergency response personnel.
 
-NFR-07 - Scalability of Cameras and Users  
+**NFR-07 - Scalability of Cameras and Users**  
 The system shall support the addition of new IP cameras, zones, and users without requiring major changes to the system architecture.
 
-NFR-08 - Clear Emergency Communication  
+**NFR-08 - Clear Emergency Communication**  
 Alert messages displayed in the mobile application shall be clear, concise, and easy to understand under emergency conditions.
 
-**NFR-09 - Data Storage Security** Sensitive user data, particularly passwords and personal information, shall be stored in the database using strong hashing or encryption methods to prevent exposure in case of a data breach.
+**NFR-09 - Data Storage Security** 
+Sensitive user data, particularly passwords and personal information, shall be stored in the database using strong hashing or encryption methods to prevent exposure in case of a data breach.
 
-**NFR-10 - Audit Log Integrity** All system logs regarding alerts, user decisions (confirm/reject), and access history shall be stored securely and protected against unauthorized modification to ensure accountability.
+**NFR-10 - Audit Log Integrity** 
+All system logs regarding alerts, user decisions (confirm/reject), and access history shall be stored securely and protected against unauthorized modification to ensure accountability.
 
-**NFR-11 - Detection Accuracy** The fire detection algorithm shall be optimized to distinguish actual fire/smoke from similar visual elements (e.g., strong lights, steam) to minimize the rate of false alarms.
+**NFR-11 - Detection Accuracy** 
+The fire detection algorithm shall be optimized to distinguish actual fire/smoke from similar visual elements (e.g., strong lights, steam) to minimize the rate of false alarms.
 
-**NFR-12 - Fire Detection Latency** The system shall detect fire or smoke events from incoming camera frames and produce a detection result within **≤ 2 seconds** after the frame is received by the cloud server.
+**NFR-12 - Fire Detection Latency** 
+The system shall detect fire or smoke events from incoming camera frames and produce a detection result within **≤ 2 seconds** after the frame is received by the cloud server.
 
-**NFR-13 - Alert Delivery Latency** Fire suspicion alerts shall be delivered to the relevant users' mobile applications within **≤ 3 seconds** after the detection decision is made.
+**NFR-13 - Alert Delivery Latency** 
+Fire suspicion alerts shall be delivered to the relevant users' mobile applications within **≤ 3 seconds** after the detection decision is made.
 
 **NFR-14 - Manager Decision Response Time**
-
 After a Fire Suspicion Alert is generated, the system shall allow the Manager to access the live camera stream and submit an approve/reject decision with a system response time of **≤ 1 second** per action.
 
 **NFR-15 - System Throughput**
-
 The system shall support simultaneous processing of video streams from at least **N cameras** without degradation in detection latency beyond defined limits.
 
 **NFR-16 - Detection Accuracy**
@@ -298,3 +310,48 @@ The fire detection algorithm shall achieve at least:
 
 - ≤ 5% false alarm rate  
     under standard lighting and environmental conditions.
+
+**NFR-17 (BYOD)**
+The system shall support access from users’ personal mobile devices (BYOD), including Android and iOS platforms, without requiring company-owned hardware.
+
+# **3.5. Use Case Model**
+This section defines the primary use cases of the system and maps them to corresponding Functional and Non-Functional Requirements. Each use case is uniquely identified and associated with specific actors. Use case diagrams will be provided separately to visually represent actor interactions and system boundaries.
+
+| Use Case ID | Use Case Name | Actors | Related FRs | Related NFRs |
+|------------|---------------|--------|-------------|--------------|
+| UC-01 | User Login | Admin, Manager, Employee, Other | FR-01 | NFR-01, NFR-03, NFR-17 |
+| UC-02 | Manage Users & Roles | Admin | FR-02, FR-03, FR-04 | NFR-02, NFR-10 |
+| UC-03 | Manage Cameras | Admin | FR-05 | NFR-07, NFR-09 |
+| UC-04 | Manage Zones | Admin | FR-06, FR-07 | NFR-02 |
+| UC-05 | Fire & Smoke Detection | System | FR-08, FR-09 | NFR-11, NFR-12, NFR-15, NFR-16 |
+| UC-06 | Fire Suspicion Alert Notification | System | FR-10 | NFR-05, NFR-13 |
+| UC-07 | Fire Alert Decision | Manager | FR-11, FR-12, FR-13, FR-17 | NFR-06, NFR-14 |
+| UC-08 | Live Camera Access | Admin, Manager | FR-14, FR-15, FR-16 | NFR-04 |
+| UC-09 | View Alerts | Manager, Employee, Other | FR-18 | NFR-08 |
+| UC-10 | Logging & Reporting | Admin, Manager | FR-19, FR-20 | NFR-10 |
+
+# **3.6. Relationship Between Requirements and Use Cases**
+Each functional requirement is realized through one or more use cases, ensuring traceability between system requirements and user interactions. Non-functional requirements define system-wide quality attributes such as security, performance, usability, and reliability, which apply across multiple use cases.
+This traceability ensures that all system behaviors are testable, measurable, and aligned with the defined requirements.
+
+# 3.7 Workflow Descriptions
+
+## 3.7.1 Alert Notification Workflow
+
+1. The system detects a potential fire event in a specific zone.
+2. A Fire Suspicion Alert is generated and sent to:
+   - The Manager (with approval authority)
+   - Employees assigned to the affected zone
+   - Other / Fire Response Unit
+3. The Manager reviews the alert and approves or rejects it.
+4. If approved, a confirmed fire alert is sent to all employees.
+5. If rejected, a false alarm notification is sent only to the affected zone and **Other** users.
+
+---
+
+## 3.7.2 Live Camera Access Workflow
+
+- When no alert exists, only the **Admin** may access live camera feeds for testing and system checks.
+- Upon a Fire Suspicion Alert, only the **Manager** gains temporary access to the relevant camera.
+- Employees and **Other** users never have live camera access under any condition.
+- After the Manager’s decision, live camera access is revoked.
