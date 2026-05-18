@@ -17,4 +17,10 @@ Fire Detect: Fire Detection and Localization System
 * Prof. Dr. Murat KOYUNCU
 
 ## Project Report
-[CENG407 Project Report](https://github.com/user-attachments/files/24414894/CENG407.pdf)
+[CENG408 Project Report](https://github.com/user-attachments/files/27958271/CENG408_G9.pdf)
+
+## Project Poster
+[Project Poster](https://github.com/user-attachments/files/27958330/Flamescope.pdf)
+
+## YouTube Demo
+[Project Demo](https://youtu.be/CnS7_NDIzxk)
