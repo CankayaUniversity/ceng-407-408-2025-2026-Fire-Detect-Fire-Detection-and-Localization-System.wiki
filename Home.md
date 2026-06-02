@@ -26,4 +26,4 @@ Fire Detect: Fire Detection and Localization System
 [Project Demo](https://youtu.be/CnS7_NDIzxk)
 
 ## Presentation
-[Project Poster](documents/project-presentation/Fire-Detect-Project-Presentation.pptx)
+[Project Presentation](https://github.com/documents/project-presentation/Fire-Detect-Project-Presentation.pptx)
